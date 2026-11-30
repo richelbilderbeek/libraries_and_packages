@@ -1,2 +1,14 @@
 # libraries_and_packages
-My libraries and packages
+
+[![Create the Zensical website](https://github.com/richelbilderbeek/libraries_and_packages/actions/workflows/create_zensical_website.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/libraries_and_packages/actions/workflows/create_zensical_website.yaml)
+
+- [Go to the nicely rendered site](https://richelbilderbeek.github.io/libraries_and_packages/)
+
+The source of the website is in the [`docs`](docs) folder,
+with the start page at [`docs/README.md`](docs/README.md).
+
+To view the website locally, run:
+
+```bash
+./scripts/deploy_zensical_website_locally.sh
+```

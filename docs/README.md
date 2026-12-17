@@ -150,7 +150,7 @@ Not on CRAN, as CRAN policy forbids [mauricer](#mauricer) to do this.
 
 #### [pirouette](https://richelbilderbeek.github.io/pirouette/)
 
-![pirouette logo](pics/pirouette_logo.svg){ align=right width="104" }
+![pirouette logo](pics/pirouette_logo.png){ align=right width="139" }
 
 Quantify the impact of an inference model in Bayesian phylogenetics.
 Published in

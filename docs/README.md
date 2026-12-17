@@ -136,6 +136,13 @@ used in
 
 - [GitHub repository](https://github.com/richelbilderbeek/scoreto)
 
+#### [tessr](https://richelbilderbeek.github.io/tessr/)
+
+Get the upcoming events of [TeSS](https://tess.elixir-europe.org/events),
+the ELIXIR Training e-Support System.
+
+- [GitHub repository](https://github.com/richelbilderbeek/tessr)
+
 #### [tiebeaur](https://richelbilderbeek.github.io/tiebeaur/)
 
 Create an inference model from a BEAST2 input (`.xml`) file.

@@ -88,42 +88,66 @@ Tracer from R: parse and analyse BEAST2 output files.
 
 ### R packages on GitHub
 
-#### [beastierinstall](https://github.com/richelbilderbeek/beastierinstall)
+#### [beastierinstall](https://richelbilderbeek.github.io/beastierinstall/)
 
 Install and uninstall BEAST2.
 Not on CRAN, as CRAN policy forbids [beastier](#beastier) to do this.
 
-#### [mauricerinstall](https://github.com/richelbilderbeek/mauricerinstall)
+- [GitHub repository](https://github.com/richelbilderbeek/beastierinstall)
+
+#### [mauricerinstall](https://richelbilderbeek.github.io/mauricerinstall/)
 
 Install and uninstall BEAST2 packages.
 Not on CRAN, as CRAN policy forbids [mauricer](#mauricer) to do this.
 
-#### [pirouette](https://github.com/richelbilderbeek/pirouette)
+- [GitHub repository](https://github.com/richelbilderbeek/mauricerinstall)
+
+#### [pirouette](https://richelbilderbeek.github.io/pirouette/)
 
 Quantify the impact of an inference model in Bayesian phylogenetics.
 Published in
 [Methods in Ecology and Evolution](https://doi.org/10.1111/2041-210X.13514).
 
-#### [plinkr](https://github.com/richelbilderbeek/plinkr)
+- [GitHub repository](https://github.com/richelbilderbeek/pirouette)
+
+#### [plinkr](https://richelbilderbeek.github.io/plinkr/)
 
 Call PLINK from R.
 
-#### [raket](https://github.com/richelbilderbeek/raket)
+- [GitHub repository](https://github.com/richelbilderbeek/plinkr)
+
+#### [raket](https://richelbilderbeek.github.io/raket/)
 
 Experiment that uses [pirouette](#pirouette).
 
-#### [ribir](https://github.com/richelbilderbeek/ribir)
+- [GitHub repository](https://github.com/richelbilderbeek/raket)
+
+#### [ribir](https://richelbilderbeek.github.io/ribir/)
 
 My personal R package, with a collection of my personal code snippets.
 
-#### [tiebeaur](https://github.com/richelbilderbeek/tiebeaur)
+- [GitHub repository](https://github.com/richelbilderbeek/ribir)
+
+#### [scoreto](https://richelbilderbeek.github.io/scoreto/)
+
+Get an overview of all resources relevant for SCoRe,
+used in
+[the SCoRe user documentation](https://nbisweden.github.io/SCoRe_user_doc/).
+
+- [GitHub repository](https://github.com/richelbilderbeek/scoreto)
+
+#### [tiebeaur](https://richelbilderbeek.github.io/tiebeaur/)
 
 Create an inference model from a BEAST2 input (`.xml`) file.
 Experimental.
 
-#### [tmhmm](https://github.com/richelbilderbeek/tmhmm)
+- [GitHub repository](https://github.com/richelbilderbeek/tiebeaur)
+
+#### [tmhmm](https://richelbilderbeek.github.io/tmhmm/)
 
 Call TMHMM, a tool to predict transmembrane helices, from R.
+
+- [GitHub repository](https://github.com/richelbilderbeek/tmhmm)
 
 ## Libraries and packages I have contributed to
 

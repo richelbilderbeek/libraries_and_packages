@@ -15,6 +15,8 @@ The build and CRAN statuses can be found at [the statuses page](statuses.md).
 
 #### [babette](https://docs.ropensci.org/babette/)
 
+![babette logo](pics/babette_logo.png){ align=right width="206" }
+
 Control BEAST2: do a full BEAST2 workflow from R,
 combining [beautier](#beautier), [beastier](#beastier),
 [mauricer](#mauricer) and [tracerer](#tracerer).
@@ -25,28 +27,44 @@ and published in
 - [CRAN page](https://CRAN.R-project.org/package=babette)
 - [GitHub repository](https://github.com/ropensci/babette)
 
+<div style="clear: both;"></div>
+
 #### [beastier](https://docs.ropensci.org/beastier/)
+
+![beastier logo](pics/beastier_logo.png){ align=right width="198" }
 
 Call BEAST2 from R.
 
 - [CRAN page](https://CRAN.R-project.org/package=beastier)
 - [GitHub repository](https://github.com/ropensci/beastier)
 
+<div style="clear: both;"></div>
+
 #### [beautier](https://docs.ropensci.org/beautier/)
+
+![beautier logo](pics/beautier_logo.png){ align=right width="232" }
 
 BEAUti from R: create BEAST2 input files using R function calls.
 
 - [CRAN page](https://CRAN.R-project.org/package=beautier)
 - [GitHub repository](https://github.com/ropensci/beautier)
 
+<div style="clear: both;"></div>
+
 #### [mauricer](https://docs.ropensci.org/mauricer/)
+
+![mauricer logo](pics/mauricer_logo.svg){ align=right width="104" }
 
 Work with BEAST2 packages from R.
 
 - [CRAN page](https://CRAN.R-project.org/package=mauricer)
 - [GitHub repository](https://github.com/ropensci/mauricer)
 
+<div style="clear: both;"></div>
+
 #### [mcbette](https://github.com/richelbilderbeek/mcbette)
+
+![mcbette logo](pics/mcbette_logo.png){ align=right width="141" }
 
 Model comparison using [babette](#babette).
 Published in the
@@ -55,7 +73,11 @@ Published in the
 - [CRAN page](https://CRAN.R-project.org/package=mcbette)
 - [GitHub repository](https://github.com/richelbilderbeek/mcbette)
 
+<div style="clear: both;"></div>
+
 #### [mhcnuggetsr](https://github.com/richelbilderbeek/mhcnuggetsr)
+
+![mhcnuggetsr logo](pics/mhcnuggetsr_logo.svg){ align=right width="104" }
 
 Call MHCnuggets, a Python tool to predict MHC class I and II epitopes,
 from R.
@@ -63,7 +85,11 @@ from R.
 - [CRAN page](https://CRAN.R-project.org/package=mhcnuggetsr)
 - [GitHub repository](https://github.com/richelbilderbeek/mhcnuggetsr)
 
+<div style="clear: both;"></div>
+
 #### [netmhc2pan](https://github.com/richelbilderbeek/netmhc2pan)
+
+![netmhc2pan logo](pics/netmhc2pan_logo.svg){ align=right width="104" }
 
 Call NetMHCIIpan, a tool to predict the binding strength
 of a peptide to an MHC-II molecule, from R.
@@ -71,7 +97,11 @@ of a peptide to an MHC-II molecule, from R.
 - [CRAN page](https://CRAN.R-project.org/package=netmhc2pan)
 - [GitHub repository](https://github.com/richelbilderbeek/netmhc2pan)
 
+<div style="clear: both;"></div>
+
 #### [pureseqtmr](https://github.com/richelbilderbeek/pureseqtmr)
+
+![pureseqtmr logo](pics/pureseqtmr_logo.svg){ align=right width="104" }
 
 Predict transmembrane protein topology
 by calling PureseqTM from R.
@@ -79,30 +109,48 @@ by calling PureseqTM from R.
 - [CRAN page](https://CRAN.R-project.org/package=pureseqtmr)
 - [GitHub repository](https://github.com/richelbilderbeek/pureseqtmr)
 
+<div style="clear: both;"></div>
+
 #### [tracerer](https://docs.ropensci.org/tracerer/)
+
+![tracerer logo](pics/tracerer_logo.png){ align=right width="179" }
 
 Tracer from R: parse and analyse BEAST2 output files.
 
 - [CRAN page](https://CRAN.R-project.org/package=tracerer)
 - [GitHub repository](https://github.com/ropensci/tracerer)
 
+<div style="clear: both;"></div>
+
 ### R packages on GitHub
 
+<div style="clear: both;"></div>
+
 #### [beastierinstall](https://richelbilderbeek.github.io/beastierinstall/)
+
+![beastierinstall logo](pics/beastierinstall_logo.svg){ align=right width="104" }
 
 Install and uninstall BEAST2.
 Not on CRAN, as CRAN policy forbids [beastier](#beastier) to do this.
 
 - [GitHub repository](https://github.com/richelbilderbeek/beastierinstall)
 
+<div style="clear: both;"></div>
+
 #### [mauricerinstall](https://richelbilderbeek.github.io/mauricerinstall/)
+
+![mauricerinstall logo](pics/mauricerinstall_logo.svg){ align=right width="104" }
 
 Install and uninstall BEAST2 packages.
 Not on CRAN, as CRAN policy forbids [mauricer](#mauricer) to do this.
 
 - [GitHub repository](https://github.com/richelbilderbeek/mauricerinstall)
 
+<div style="clear: both;"></div>
+
 #### [pirouette](https://richelbilderbeek.github.io/pirouette/)
+
+![pirouette logo](pics/pirouette_logo.svg){ align=right width="104" }
 
 Quantify the impact of an inference model in Bayesian phylogenetics.
 Published in
@@ -110,25 +158,41 @@ Published in
 
 - [GitHub repository](https://github.com/richelbilderbeek/pirouette)
 
+<div style="clear: both;"></div>
+
 #### [plinkr](https://richelbilderbeek.github.io/plinkr/)
+
+![plinkr logo](pics/plinkr_logo.svg){ align=right width="104" }
 
 Call PLINK from R.
 
 - [GitHub repository](https://github.com/richelbilderbeek/plinkr)
 
+<div style="clear: both;"></div>
+
 #### [raket](https://richelbilderbeek.github.io/raket/)
+
+![raket logo](pics/raket_logo.svg){ align=right width="104" }
 
 Experiment that uses [pirouette](#pirouette).
 
 - [GitHub repository](https://github.com/richelbilderbeek/raket)
 
+<div style="clear: both;"></div>
+
 #### [ribir](https://richelbilderbeek.github.io/ribir/)
+
+![ribir logo](pics/ribir_logo.svg){ align=right width="104" }
 
 My personal R package, with a collection of my personal code snippets.
 
 - [GitHub repository](https://github.com/richelbilderbeek/ribir)
 
+<div style="clear: both;"></div>
+
 #### [scoreto](https://richelbilderbeek.github.io/scoreto/)
+
+![scoreto logo](pics/scoreto_logo.svg){ align=right width="104" }
 
 Get an overview of all resources relevant for SCoRe,
 used in
@@ -136,25 +200,39 @@ used in
 
 - [GitHub repository](https://github.com/richelbilderbeek/scoreto)
 
+<div style="clear: both;"></div>
+
 #### [tessr](https://richelbilderbeek.github.io/tessr/)
+
+![tessr logo](pics/tessr_logo.svg){ align=right width="104" }
 
 Get the upcoming events of [TeSS](https://tess.elixir-europe.org/events),
 the ELIXIR Training e-Support System.
 
 - [GitHub repository](https://github.com/richelbilderbeek/tessr)
 
+<div style="clear: both;"></div>
+
 #### [tiebeaur](https://richelbilderbeek.github.io/tiebeaur/)
+
+![tiebeaur logo](pics/tiebeaur_logo.svg){ align=right width="104" }
 
 Create an inference model from a BEAST2 input (`.xml`) file.
 Experimental.
 
 - [GitHub repository](https://github.com/richelbilderbeek/tiebeaur)
 
+<div style="clear: both;"></div>
+
 #### [tmhmm](https://richelbilderbeek.github.io/tmhmm/)
+
+![tmhmm logo](pics/tmhmm_logo.svg){ align=right width="104" }
 
 Call TMHMM, a tool to predict transmembrane helices, from R.
 
 - [GitHub repository](https://github.com/richelbilderbeek/tmhmm)
+
+<div style="clear: both;"></div>
 
 ## Libraries and packages I have contributed to
 

@@ -1,6 +1,8 @@
 # Libraries and packages
 
-This is Richèl Bilderbeek's collection of libraries and packages:
+This is
+[Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/)'s
+collection of libraries and packages:
 the ones I have written and the ones I have contributed to.
 Tools can be found at [my tools page](https://richelbilderbeek.github.io/tools/).
 

@@ -236,6 +236,48 @@ Call TMHMM, a tool to predict transmembrane helices, from R.
 
 <div style="clear: both;"></div>
 
+## Unmaintained and/or unfinished
+
+These R packages are archived: the code can be read, but is not worked on anymore.
+
+### [cirthree](https://github.com/richelbilderbeek/cirthree)
+
+Lesson 3 of
+[a course on collaborating in R](https://github.com/richelbilderbeek/collaboration_in_r):
+call C++ code from R.
+
+### [huisweis](https://github.com/richelbilderbeek/huisweis)
+
+Reproduce the research on the biodiversity of plankton
+by [Huisman and Weissing (1999)](https://doi.org/10.1038/46540).
+
+### [nsphsr](https://github.com/richelbilderbeek/nsphsr)
+
+Work with simulated data that mimics
+the Northern Sweden Population Health Study.
+
+### [rchipelago](https://github.com/richelbilderbeek/rchipelago)
+
+Sietze Norder's package, to which I contributed:
+create global maps of islands through time.
+
+### [tmh](https://github.com/richelbilderbeek/tmh)
+
+Predict transmembrane helices from an amino acid sequence.
+
+### [wiritttea](https://github.com/richelbilderbeek/wiritttea)
+
+Analyse the results of the simulations done by [wiritttes](#wiritttes).
+The name is an abbreviation of
+'What If Reproductive Isolation Takes Time To Establish: Analysis'.
+
+### [wiritttes](https://github.com/richelbilderbeek/wiritttes)
+
+Simulate phylogenies in which reproductive isolation takes time to establish
+and analyse these with BEAST2.
+The name is an abbreviation of
+'What If Reproductive Isolation Takes Time To Establish: Simulation'.
+
 ## Libraries and packages I have contributed to
 
 - [DAISIE](https://github.com/rsetienne/DAISIE):

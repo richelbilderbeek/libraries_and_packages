@@ -15,7 +15,7 @@ The build and CRAN statuses can be found at [the statuses page](statuses.md).
 
 ### R packages on CRAN
 
-#### [babette](https://docs.ropensci.org/babette/)
+#### [babette](https://ropensci.github.io/babette/)
 
 ![babette logo](pics/babette_logo.png){ align=right width="206" }
 
@@ -31,7 +31,7 @@ and published in
 
 <div style="clear: both;"></div>
 
-#### [beastier](https://docs.ropensci.org/beastier/)
+#### [beastier](https://ropensci.github.io/beastier/)
 
 ![beastier logo](pics/beastier_logo.png){ align=right width="198" }
 
@@ -42,7 +42,7 @@ Call BEAST2 from R.
 
 <div style="clear: both;"></div>
 
-#### [beautier](https://docs.ropensci.org/beautier/)
+#### [beautier](https://ropensci.github.io/beautier/)
 
 ![beautier logo](pics/beautier_logo.png){ align=right width="232" }
 
@@ -53,7 +53,7 @@ BEAUti from R: create BEAST2 input files using R function calls.
 
 <div style="clear: both;"></div>
 
-#### [mauricer](https://docs.ropensci.org/mauricer/)
+#### [mauricer](https://ropensci.github.io/mauricer/)
 
 ![mauricer logo](pics/mauricer_logo.svg){ align=right width="104" }
 
@@ -113,7 +113,7 @@ by calling PureseqTM from R.
 
 <div style="clear: both;"></div>
 
-#### [tracerer](https://docs.ropensci.org/tracerer/)
+#### [tracerer](https://ropensci.github.io/tracerer/)
 
 ![tracerer logo](pics/tracerer_logo.png){ align=right width="179" }
 

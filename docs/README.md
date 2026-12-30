@@ -240,6 +240,12 @@ Call TMHMM, a tool to predict transmembrane helices, from R.
 
 These R packages are archived: the code can be read, but is not worked on anymore.
 
+### [becosys](https://github.com/richelbilderbeek/becosys)
+
+Use multiple models of speciation in the same way:
+the time-dependent speciation model, the diversity-dependent model,
+the protracted birth-death model and the multiple birth model.
+
 ### [cirthree](https://github.com/richelbilderbeek/cirthree)
 
 Lesson 3 of

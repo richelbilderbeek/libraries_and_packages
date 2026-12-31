@@ -64,7 +64,7 @@ Work with BEAST2 packages from R.
 
 <div style="clear: both;"></div>
 
-#### [mcbette](https://github.com/richelbilderbeek/mcbette)
+#### [mcbette](https://github.com/ropensci/mcbette)
 
 ![mcbette logo](pics/mcbette_logo.png){ align=right width="141" }
 
@@ -73,7 +73,7 @@ Published in the
 [Journal of Open Source Software](https://doi.org/10.21105/joss.02762).
 
 - [CRAN page](https://CRAN.R-project.org/package=mcbette)
-- [GitHub repository](https://github.com/richelbilderbeek/mcbette)
+- [GitHub repository](https://github.com/ropensci/mcbette)
 
 <div style="clear: both;"></div>
 
